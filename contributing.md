@@ -200,4 +200,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*SCP: Secret Laboratory · Updated 2026-11-29 · Shared under the MIT License*
+*SCP: Secret Laboratory · Updated 2026-11-30 · Shared under the MIT License*
